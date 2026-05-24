@@ -124,7 +124,7 @@ El HC-SR505 ofrece la mejor relación entre **simplicidad de integración, tama�
 R_lim = (V_OH - V_F) / I_LED
 R_lim = (5.0 V - 2.0 V) / 0.020 A = 150 Ω  →  Comercial: 220 Ω
 
-I_real = (5.0 - 2.0) / 220 ≈ 13.6 mA  ✅ (< 40 mA límite del pin Arduino)
+I_real = (5.0 - 2.0) / 220 ≈ 13.6 mA  (< 40 mA límite del pin Arduino)
 ```
 
 ### Diagrama esquemático textual
