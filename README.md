@@ -1,4 +1,4 @@
-# 🔴 Sistema de Detección de Movimiento y Alerta Visual · PIR + Arduino UNO
+# Sistema de Detección de Movimiento y Alerta Visual · PIR + Arduino UNO
 
 > Sistema embebido de bajo costo para detección de presencia humana en espacios delimitados, usando sensor infrarrojo pasivo HC-SR505 y LED rojo como actuador de alerta visual.
 
@@ -14,7 +14,7 @@
 
 ---
 
-## 📋 Tabla de Contenidos
+## Tabla de Contenidos
 
 - [Descripción del Proyecto](#-descripción-del-proyecto)
 - [Problemática Abordada](#-problemática-abordada)
@@ -29,7 +29,7 @@
 
 ---
 
-## 📌 Descripción del Proyecto
+## Descripción del Proyecto
 
 Este proyecto implementa un **sistema embebido de detección de movimiento y alerta visual** desarrollado sobre la plataforma **Arduino UNO**. El sistema integra:
 
@@ -41,7 +41,7 @@ El sistema fue verificado en dos etapas: primero mediante **simulación en Tinke
 
 ---
 
-## 🚨 Problemática Abordada
+## Problemática Abordada
 
 La vigilancia de espacios físicos ante el ingreso no autorizado de personas es una necesidad cotidiana en entornos domésticos, educativos, comerciales e industriales. Los sistemas de seguridad comerciales disponibles en el mercado presentan dos barreras principales:
 
@@ -52,7 +52,7 @@ Este proyecto plantea una alternativa basada en sistemas embebidos de bajo costo
 
 ---
 
-## 🏗️ Arquitectura del Sistema
+## Arquitectura del Sistema
 
 El sistema sigue un flujo de datos unidireccional compuesto por tres bloques funcionales:
 
@@ -79,7 +79,7 @@ El sistema sigue un flujo de datos unidireccional compuesto por tres bloques fun
 
 ---
 
-## 🛒 Lista de Componentes
+## Lista de Componentes
 
 | # | Componente | Descripción | Cantidad |
 |---|-----------|-------------|----------|
@@ -106,7 +106,7 @@ El HC-SR505 ofrece la mejor relación entre **simplicidad de integración, tama�
 
 ---
 
-## 🔌 Diagrama de Conexiones
+## Diagrama de Conexiones
 
 ### Tabla de conexiones
 
@@ -140,11 +140,11 @@ Arduino UNO
 └─────────────┘
 ```
 
-> 💡 **Nota de simulación:** En Tinkercad se utilizó el sensor **Parallax 555-28027** como equivalente funcional. Sus pines y especificaciones difieren del HC-SR505 real, pero opera bajo el mismo principio piroléctrico. El hardware real usa exclusivamente el HC-SR505.
+ **Nota de simulación:** En Tinkercad se utilizó el sensor **Parallax 555-28027** como equivalente funcional. Sus pines y especificaciones difieren del HC-SR505 real, pero opera bajo el mismo principio piroléctrico. El hardware real usa exclusivamente el HC-SR505.
 
 ---
 
-## 💻 Código Fuente
+## Código Fuente
 
 ```cpp
 // ============================================================
@@ -210,7 +210,7 @@ void loop() {
 
 ---
 
-## 🚀 Instrucciones de Uso
+## Instrucciones de Uso
 
 ### Requisitos previos
 
@@ -235,7 +235,7 @@ void loop() {
 
 ### Paso 3 — Calibración inicial
 
-> ⚠️ **Importante:** Al encender el sistema, el sensor necesita **15 segundos** para calibrarse. Durante este tiempo el LED permanecerá apagado y el monitor serie mostrará:
+>  **Importante:** Al encender el sistema, el sensor necesita **15 segundos** para calibrarse. Durante este tiempo el LED permanecerá apagado y el monitor serie mostrará:
 > ```
 > --- Waiting 15 seconds for sensor calibration ---
 > ```
@@ -261,7 +261,7 @@ void loop() {
 
 ---
 
-## 📊 Resultados
+## Resultados
 
 ### Entorno controlado (laboratorio cerrado)
 
@@ -282,7 +282,7 @@ Con filtro de 3 lecturas consecutivas → Reducción significativa de falsas ala
 
 ---
 
-## ⚠️ Limitaciones y Trabajo Futuro
+## Limitaciones y Trabajo Futuro
 
 | Limitación actual | Posible mejora |
 |-------------------|----------------|
@@ -294,7 +294,7 @@ Con filtro de 3 lecturas consecutivas → Reducción significativa de falsas ala
 
 ---
 
-## 👥 Autores
+## Autores
 
 | Nombre | Correo institucional |
 |--------|---------------------|
@@ -306,7 +306,7 @@ Con filtro de 3 lecturas consecutivas → Reducción significativa de falsas ala
 
 ---
 
-## 📄 Referencias
+## Referencias
 
 - [HC-SR505 Datasheet — Senba Sensing Technology](https://www.epitran.it/ebayDrive/datasheet/44.pdf)
 - [Arduino UNO Rev3 Technical Specifications](https://docs.arduino.cc/hardware/uno-rev3/)
